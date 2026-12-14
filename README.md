@@ -10,7 +10,9 @@ Download the repository and open [index.html](index.html) in a browser. The demo
 
 1. Choose **Normal capacity**. Station B delivers a usable image at T+27, before the T+30 deadline.
 2. Choose **Shorten Station B’s window**. B can carry only 300 MB of the required 600 MB. EVE reports that no route is on time and shows Station A as the T+55 alternative.
-3. Select **Run system tests** to show eight checks covering route selection, capacity, authorisation, compatibility, availability and the deadline boundary.
+3. Select **Test all three layers** to show 13 checks grouped into image ranking, simulated app/receiver compatibility and delivery scheduling.
+
+The three panels show the ranked synthetic tiles, profile eligibility and station decision. The selected tile is passed into the scheduler. The compatibility layer checks mock profile metadata and does not run on actual flight hardware.
 
 The timeline includes five assumed minutes of ground processing for each viable route. The prototype demonstrates the routing decision and audit trail with local data. It does not contact satellites or ground-station services.
 
