@@ -18,6 +18,10 @@ The timeline includes five assumed minutes of ground processing for each viable 
 
 [Read the full proposal](PROPOSAL.md)
 
+## Imagery attribution
+
+The analyst preview includes a [historical Noto Peninsula Landsat image](https://science.nasa.gov/earth/earth-observatory/earthquake-lifts-the-noto-peninsula-152350/) acquired on 17 January 2024, by Lauren Dauphin for NASA Earth Observatory using U.S. Geological Survey Landsat data. It is a visual reference for the scenario. The radar package and downlink are simulated. The [image’s public-domain attribution](https://commons.wikimedia.org/wiki/File:Japaneq_oli_20240117_lrg_noto_peninsula.jpg) is separate from the MIT licence for the project code.
+
 ## Licence
 
 [MIT](LICENSE)
