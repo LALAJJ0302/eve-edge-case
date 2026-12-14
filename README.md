@@ -17,3 +17,7 @@ The three panels show the ranked synthetic tiles, profile eligibility and statio
 The timeline includes five assumed minutes of ground processing for each viable route. The prototype demonstrates the routing decision and audit trail with local data. It does not contact satellites or ground-station services.
 
 [Read the full proposal](PROPOSAL.md)
+
+## Licence
+
+[MIT](LICENSE)
